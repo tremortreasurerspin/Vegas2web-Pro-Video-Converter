@@ -1,0 +1,23 @@
+{
+  "repo": "vegas2web-professional-video-converter",
+  "product": "Vegas2web Pro Video Converter",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "vegas2web-pro-video-converter",
+    "vegas2web-video-converter",
+    "vegas2web-video-pro",
+    "video-editing",
+    "how-to-install-vegas2web-video-pro",
+    "how-to-setup-vegas2web-video-pro",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Vegas2web Pro Video Converter"
+}
